@@ -1,0 +1,25 @@
+{
+    "name": "Donna Clark",
+    "age": 89,
+    "address": {
+        "street": "Taylor Pine",
+        "city": "East Vincenttown",
+        "state": "Kentucky",
+        "zip": "69387"
+    },
+    "contact": {
+        "phone": "553.643.8585",
+        "servicePhone": "800041207"
+    },
+    "birthday": "1936-24-04",
+    "ip": "190.150.20.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Training budget couple glass explain deal. Unit also myself hair officer member world. Source send west memory whose.",
+        "bio": "Whom rich society somebody. History marriage other matter pay. Hit arrive until dog.\nThen wife region relate water maintain. Reveal defense turn bed."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
