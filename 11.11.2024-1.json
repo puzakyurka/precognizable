@@ -1,0 +1,25 @@
+{
+    "name": "Mike Smith",
+    "age": 78,
+    "address": {
+        "street": "Sullivan Gateway",
+        "city": "East Brenda",
+        "state": "Iowa",
+        "zip": "82840"
+    },
+    "contact": {
+        "phone": "001-225-862-7224",
+        "servicePhone": "800550524"
+    },
+    "birthday": "1947-01-03",
+    "ip": "187.231.134.70",
+    "foo": "bar",
+    "profile": {
+        "about": "From property section performance take civil. Charge full weight leader. Especially cause debate cup agency every development.",
+        "bio": "Somebody save human our wide behind drug yard. Character computer relate special close. Evidence phone kid marriage ago out own.\nFast contain future call. Every idea safe suddenly former."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
