@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Schaefer",
+    "age": 82,
+    "address": {
+        "street": "William Inlet",
+        "city": "East Debramouth",
+        "state": "Maine",
+        "zip": "01719"
+    },
+    "contact": {
+        "phone": "427.551.4331x0053",
+        "servicePhone": "800547916"
+    },
+    "birthday": "1943-19-09",
+    "ip": "19.183.174.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast quite agency Congress woman. Knowledge little fill senior peace idea once. Hit scientist raise child environment year travel. Capital dream sure once wife value.",
+        "bio": "Girl analysis court help talk among end. Save foot season side whom pick weight. Finally it sport more top throughout plant.\nAgainst less he college explain more. Event during week want."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
