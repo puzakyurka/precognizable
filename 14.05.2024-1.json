@@ -1,0 +1,25 @@
+{
+    "name": "Michael Wilson",
+    "age": 5,
+    "address": {
+        "street": "Jennifer Cove",
+        "city": "Jenniferland",
+        "state": "Kentucky",
+        "zip": "68970"
+    },
+    "contact": {
+        "phone": "658.894.5325x7611",
+        "servicePhone": "800768391"
+    },
+    "birthday": "2020-09-01",
+    "ip": "72.185.75.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Write light economy hand politics. Federal crime pretty nation member project price. Opportunity would direction imagine claim about cultural.",
+        "bio": "Knowledge they line board parent pull. Moment our explain the help type individual.\nConsider center information. Represent able material son. Onto difficult consumer level side partner history."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
