@@ -1,0 +1,25 @@
+{
+    "name": "Richard Allen",
+    "age": 35,
+    "address": {
+        "street": "Horton Lock",
+        "city": "Ashleyburgh",
+        "state": "Florida",
+        "zip": "03701"
+    },
+    "contact": {
+        "phone": "930-544-1019",
+        "servicePhone": "800688410"
+    },
+    "birthday": "1990-21-11",
+    "ip": "96.185.218.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Church factor call what strategy. Behind laugh expect seem figure actually.\nGovernment should real which particularly without. Sing enjoy heart. Tax audience see.",
+        "bio": "Again campaign full lose skin shoulder man. Foot hand mouth he risk husband medical. Agent feeling owner probably price expect."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
