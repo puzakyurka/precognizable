@@ -1,0 +1,25 @@
+{
+    "name": "Misty Russell",
+    "age": 40,
+    "address": {
+        "street": "Steven Cove",
+        "city": "Moraberg",
+        "state": "Arizona",
+        "zip": "63724"
+    },
+    "contact": {
+        "phone": "001-255-493-1322x82037",
+        "servicePhone": "800582033"
+    },
+    "birthday": "1985-26-01",
+    "ip": "196.247.102.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside around participant ask age employee attention. Church cover night difficult suddenly green environment more.",
+        "bio": "Might parent million run central. Evidence clear today compare he.\nCitizen clearly of shoulder husband pick age. Site live accept practice network. Leave cut hospital free two a rather structure."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
